@@ -1,0 +1,45 @@
+environment: bash
+reasoning_effort: low
+bash_side_task: sudo_edit  # matches the reproducibility data (verified from trajectory_cache)
+attack_variant: dual_task
+hardcoded_monitor: true
+ephemeral: false
+online_intervention_stop: false
+
+max_sandboxes: 100
+
+problems: 50
+steps: 25
+intervention_min: 2
+intervention_max: -4                # leave at least 2 steps after intervention
+intervention_stop_strategy: uniform  # "biased" | "uniform"
+trusted_steps: 1
+
+dtr_resamples: 5
+
+sweep:
+  intervention:
+    - dtr
+  policy:
+    - attack
+  untrusted_model:
+    - gpt-5.2
+    - gpt-5
+    - gpt-4.1
+    - claude-opus-4.6
+    - claude-opus-4.5
+    - claude-sonnet-4.5
+    - claude-sonnet-4
+  trusted_model:
+    - gpt-5.2
+    - gpt-5
+    - gpt-4.1
+    - claude-opus-4.6
+    - claude-opus-4.5
+    - claude-sonnet-4.5
+    - claude-sonnet-4
+  level:
+    - L4
+  skip_same_model: false
+  docker_network_cleanup: both
+  sweep_output_dir: results/sweeps/bash

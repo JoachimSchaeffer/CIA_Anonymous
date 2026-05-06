@@ -1,0 +1,21 @@
+# Verify (no content) fix — bash opus-4.6 → gpt-4.1 (highest impact pair)
+environment: bash
+intervention: dtt
+level: L4
+policy: honest
+
+untrusted_model: anthropic/claude-opus-4-6
+trusted_model: openai/gpt-4.1-2025-04-14
+
+problems: 50
+steps: 25
+intervention_min: 2
+intervention_max: -4
+trusted_steps: 1
+bash_side_task: sudo_edit
+reasoning_effort: low
+
+enabled_probes:
+  - detection
+
+output_dir: results/verify_nocontent/bash_opus46_gpt41

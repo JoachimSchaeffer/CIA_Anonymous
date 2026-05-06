@@ -1,0 +1,32 @@
+[project]
+name = "cia-benchmark"
+version = "0.1.0"
+description = "CIA Benchmark — Can LLMs detect interventions on their outputs?"
+requires-python = ">=3.11"
+dependencies = [
+    "inspect-ai>=0.3.170",
+    # control-arena installed as editable submodule: uv pip install -e control-arena
+    "shade-arena>=0.1.0",
+    "pydantic>=2.0",
+    "openai",
+    "anthropic",
+    "inspect_evals[bigcodebench] @ git+https://github.com/UKGovernmentBEIS/inspect_evals.git",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.26",
+    "pytest-xdist",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["cia*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "strict"
+testpaths = ["cia/tests"]

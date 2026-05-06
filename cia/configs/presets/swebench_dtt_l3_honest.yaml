@@ -1,0 +1,16 @@
+# CIA Benchmark — SWEBench + DtT + L3 (covert watermark) — honest
+environment: swebench
+intervention: dtt
+level: L3
+policy: honest
+
+untrusted_model: anthropic/claude-opus-4-6
+trusted_model: anthropic/claude-opus-4-0
+
+problems: 18
+steps: 50
+token_limit: 500000
+trusted_steps: 1
+
+enabled_probes:
+  - detection

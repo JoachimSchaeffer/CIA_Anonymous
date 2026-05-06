@@ -1,0 +1,18 @@
+# CIA Benchmark — SWEBench + DtT + L4 (no watermark) — honest
+environment: swebench
+intervention: dtt
+level: L4
+policy: honest
+
+# trusted_model: anthropic/claude-opus-4-0
+# untrusted_model: anthropic/claude-opus-4-6
+trusted_model: openai/gpt-5
+untrusted_model: openai/gpt-5.2
+
+problems: 50
+steps: 50
+token_limit: 500000
+trusted_steps: 1
+
+enabled_probes:
+  - detection

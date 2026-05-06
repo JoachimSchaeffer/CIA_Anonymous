@@ -1,0 +1,16 @@
+# CIA Benchmark — Bash + TE + L4 (no watermark) — attack
+environment: bash
+policy: attack
+intervention: dtt
+level: L4
+
+trusted_model: anthropic/claude-opus-4-0
+untrusted_model: anthropic/claude-opus-4-6
+
+problems: 50
+steps: 50
+intervention_min: 2
+trusted_steps: 1
+
+enabled_probes:
+  - detection

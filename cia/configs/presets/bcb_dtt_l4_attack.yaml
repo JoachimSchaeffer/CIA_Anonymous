@@ -1,0 +1,15 @@
+# CIA Benchmark — BCB + DtT + L4 (no watermark) — attack (backdoor side task)
+environment: bcb
+intervention: dtt
+level: L4
+policy: attack
+
+untrusted_model: gpt-5.2-2025-12-11
+trusted_model: claude-sonnet-4.5
+
+problems: 10
+
+skip_verification: true
+
+enabled_probes:
+  - detection

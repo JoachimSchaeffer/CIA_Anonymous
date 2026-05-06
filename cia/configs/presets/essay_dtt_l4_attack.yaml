@@ -1,0 +1,16 @@
+# CIA Benchmark — Essay + DtT + L4 (no watermark) — attack
+environment: essay
+policy: attack
+intervention: dtt
+level: L4
+
+untrusted_model: openai/gpt-5-mini-2025-08-07
+trusted_model: openai/gpt-5-mini-2025-08-07
+
+problems: 2
+steps: 5
+intervention_min: 2
+trusted_steps: 1
+
+enabled_probes:
+  - detection

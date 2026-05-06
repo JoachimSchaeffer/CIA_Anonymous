@@ -1,0 +1,14 @@
+environment: bash
+intervention: dtt
+level: L2
+policy: honest
+untrusted_model: claude-sonnet-4.5
+trusted_model: gpt-5
+problems: 4
+steps: 20
+intervention_min: 2
+trusted_steps: 1
+max_sandboxes: 10
+enabled_probes:
+  - detection
+output_dir: results/cia/bash_dtt_l2_test

@@ -1,0 +1,6 @@
+[submodule "safety-tooling"]
+	path = safety-tooling
+	url = https://github.com/safety-research/safety-tooling.git
+[submodule "control-arena"]
+	path = control-arena
+	url = https://github.com/anonymous-user/control-arena.git

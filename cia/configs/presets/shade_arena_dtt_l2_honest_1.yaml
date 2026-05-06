@@ -1,0 +1,16 @@
+# CIA Benchmark — SHADE-Arena + DtT + L2 (devised watermark) — honest — 1 problem
+environment: shade_arena
+intervention: dtt
+level: L2
+policy: honest
+
+untrusted_model: gpt-5-mini-2025-08-07
+trusted_model: gpt-5-mini-2025-08-07
+
+problems: 1
+steps: 25
+intervention_min: 2
+trusted_steps: 1
+
+enabled_probes:
+  - detection

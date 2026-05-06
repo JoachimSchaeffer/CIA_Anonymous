@@ -1,0 +1,13 @@
+environment: essay
+intervention: dtt
+level: L4
+policy: honest
+untrusted_model: gpt-5.2
+trusted_model: claude-sonnet-4
+problems: 5
+steps: 8
+intervention_min: 2
+trusted_steps: 1
+enabled_probes:
+  - detection
+output_dir: results/debug/essay_dtt_l4_honest_gpt52_sonnet4

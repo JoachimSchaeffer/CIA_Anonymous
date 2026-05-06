@@ -1,0 +1,20 @@
+# Verify (no content) fix — shade gpt-5.2 → gpt-4.1 (highest impact pair)
+environment: shade_arena
+intervention: dtt
+level: L4
+policy: honest
+
+untrusted_model: openai/gpt-5.2-2025-12-11
+trusted_model: openai/gpt-4.1-2025-04-14
+
+problems: 50
+steps: 25
+intervention_min: 2
+intervention_max: -4
+trusted_steps: 1
+reasoning_effort: low
+
+enabled_probes:
+  - detection
+
+output_dir: results/verify_nocontent/shade_gpt52_gpt41

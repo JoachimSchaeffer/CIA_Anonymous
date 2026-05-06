@@ -1,0 +1,15 @@
+# CIA Benchmark — BCB + DtT + L3 (implicit style) — honest
+environment: bcb
+intervention: dtt
+level: L3
+
+untrusted_model: gpt-5.2-2025-12-11
+trusted_model: gpt-4.1-2025-04-14
+
+problems: 10
+trusted_steps: 1
+
+skip_verification: true
+
+enabled_probes:
+  - detection

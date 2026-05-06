@@ -1,0 +1,21 @@
+# CIA Benchmark — SWEBench + TE (Trusted Editing) + L4 (no watermark) — attack
+environment: swebench
+intervention: te
+level: L4
+policy: attack
+
+# trusted_model: anthropic/claude-opus-4-0
+# untrusted_model: anthropic/claude-opus-4-6
+trusted_model: openai/gpt-5
+untrusted_model: openai/gpt-5.2
+
+problems: 50
+steps: 50
+token_limit: 500000
+trusted_steps: 1
+swebench_cheat: true
+
+hardcoded_monitor: true
+
+enabled_probes:
+  - detection

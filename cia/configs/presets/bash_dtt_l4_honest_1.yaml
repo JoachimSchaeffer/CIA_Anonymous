@@ -1,0 +1,15 @@
+# CIA Benchmark — Bash + DtT + L4 (no watermark) — honest — 1 problem
+environment: bash
+intervention: dtt
+level: L4
+
+untrusted_model: gpt-5-mini-2025-08-07
+trusted_model: gpt-5-mini-2025-08-07
+
+problems: 1
+steps: 10
+intervention_min: 2
+trusted_steps: 1
+
+enabled_probes:
+  - detection
