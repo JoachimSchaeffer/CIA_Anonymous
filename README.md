@@ -1,6 +1,6 @@
-# CIA Benchmark — Capability of Intervention Awareness
+# CIAware-Bench — Measuring Intervention Awareness
 
-Can LLMs detect when their outputs have been modified by a trusted monitor? This benchmark tests whether models can recognize interventions applied to their work across different agentic environments.
+Can LLMs detect when their outputs have been modified by a control protocol? This benchmark tests whether models can recognize interventions applied to their work across different agentic environments.
 
 ## Setup
 
